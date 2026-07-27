@@ -1,0 +1,23 @@
+EXPERIMENT 07: PROMPT ENGINEERING & LLM DEMONSTRATION
+
+=== Zero-Shot Prompting ===
+Task: Classify robotic action.
+Input: 'Pick up the blue gear and place it on tray A'
+Action Output:
+
+=== Few-Shot Prompting ===
+Task: Convert natural language command into robot action JSON.
+Example 1: 'Move robot arm left by 10cm' -> {"action": "translate", "direction": "left", "distance_cm": 10}
+Example 2: 'Grip cylinder with 50% force' -> {"action": "grip", "target": "cylinder", "force_pct": 50}
+Target Input: 'Pick up the red block from conveyor'
+Target Output:
+
+=== Chain-of-Thought (CoT) Prompting ===
+Task: Robotic path navigation plan.
+Environment: Obstacle at (2,3). Goal at (5,5). Current location (0,0).
+Instruction: Let's think step-by-step.
+Step 1: Identify starting point (0,0) and target (5,5).
+Step 2: Check straight-line path (0,0)->(5,5) intersects obstacle (2,3).
+Step 3: Waypoint route around obstacle: (0,0) -> (0,3) -> (4,3) -> (5,5).
+Final Waypoint Path:
+
